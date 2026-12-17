@@ -1,0 +1,398 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdfaf6;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* شريط التنقل */
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    color: #d35400;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    font-weight: 500;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #d35400;
+    border-bottom: 2px solid #d35400;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* الواجهة الرئيسية (Hero) */
+.hero {
+    background-color: #2c241b;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.hero-content h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d35400;
+    color: #ffffff;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #b84600;
+}
+
+/* الأقسام والبطاقات */
+.section-title {
+    text-align: center;
+    margin: 40px 0 25px;
+    font-size: 28px;
+    color: #d35400;
+}
+
+.featured {
+    padding-bottom: 50px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 10px 10px;
+    font-size: 20px;
+}
+
+.card p {
+    padding: 0 15px;
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 10px;
+}
+
+.price {
+    display: inline-block;
+    color: #d35400;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* تذييل الصفحة */
+.footer {
+    background-color: #2c241b;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* التجاوب مع الشاشات المتوسطة (تابلت) */
+@media (max-width: 768px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+    }
+}
+
+/* التجاوب مع الشاشات الصغيرة (جوال) */
+@media (max-width: 576px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: #ffffff;
+        width: 100%;
+        padding: 15px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        text-align: center;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        height: 350px;
+    }
+}
+/* صفحة قائمة الطعام والفلترة */
+.menu-section {
+    padding-bottom: 50px;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    padding: 8px 18px;
+    border: 1px solid #d35400;
+    background-color: #ffffff;
+    color: #d35400;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #d35400;
+    color: #ffffff;
+}
+/* صفحة من نحن */
+.about-section {
+    padding-bottom: 50px;
+}
+
+.about-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #2c241b;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #555;
+}
+
+.about-text h4 {
+    margin: 20px 0 10px;
+    color: #d35400;
+}
+
+.about-text ul {
+    margin-right: 20px;
+}
+
+.about-text li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.about-img {
+    flex: 1;
+}
+
+.about-img img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* صفحة حجز وتواصل */
+.contact-section {
+    padding-bottom: 50px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.form-container,
+.contact-info {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h3,
+.contact-info h3 {
+    margin-bottom: 20px;
+    color: #d35400;
+    border-bottom: 2px solid #fdfaf6;
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.form-group input:focus {
+    border-color: #d35400;
+    outline: none;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+.form-success {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.map-placeholder {
+    background-color: #f1f1f1;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    border: 1px dashed #ccc;
+    color: #666;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* التجاوب لصفحتي من نحن والتواصل */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}

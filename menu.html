@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم زاد | قائمة الطعام</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">مطعم زاد</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="menu.html" class="active">قائمة الطعام</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">حجز وتواصل</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <!-- عنوان القائمة وأزرار الفلترة -->
+    <section class="menu-section container">
+        <h2 class="section-title">قائمة الطعام</h2>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">الكل</button>
+            <button class="filter-btn" data-category="main">أطباق رئيسية</button>
+            <button class="filter-btn" data-category="snacks">مقبلات وخفايف</button>
+            <button class="filter-btn" data-category="desserts">حلويات ومشروبات</button>
+        </div>
+        <div class="cards-grid">
+            <!-- أطباق رئيسية -->
+            <div class="card menu-item" data-category="main">
+                <img src="images/dish1.jpg" alt="كبسة دجاج">
+                <h3>كبسة دجاج على الفحم</h3>
+                <p>أرز بسمتي متبل مع دجاج مشوي على الفحم يقدم مع صلصة الدقوس.</p>
+                <span class="price">25 شيكل</span>
+            </div>
+
+            <div class="card menu-item" data-category="main">
+                <img src="images/dish2.jpg" alt="معكرونة بالبشاميل">
+                <h3>معكرونة بالبشاميل</h3>
+                <p>طبقات المعكرونة مع اللحم المفروم وصلصة البشاميل الكريمية بالفرن.</p>
+                <span class="price">20 شيكل</span>
+            </div>
+
+            <div class="card menu-item" data-category="main">
+                <img src="images/dish3.jpg" alt="مشاوي مشكلة">
+                <h3>مشاوي مشكلة</h3>
+                <p>تشكيلة من الكباب والشيش طاووق والريش تقدم مع الخبز والسلطات.</p>
+                <span class="price">45 شيكل</span>
+            </div>
+
+            <!-- مقبلات وخفايف -->
+            <div class="card menu-item" data-category="snacks">
+                <img src="images/dish4.jpg" alt="مقبلات مشكلة">
+                <h3>مقبلات مشكلة وسمبوسك</h3>
+                <p>سمبوسك مقرمش، حمص بزيت الزيتون، ورق عنب، كبة مقلية وسلطة فتوش.</p>
+                <span class="price">15 شيكل</span>
+            </div>
+
+            <!-- حلويات ومشروبات -->
+            <div class="card menu-item" data-category="desserts">
+                <img src="images/dish5.jpg" alt="حلويات شرقية">
+                <h3>كنافة وحلويات شرقية</h3>
+                <p>كنافة نابلسية دافئة بالجبنة والفستق، مع أم علي وبقلاوة غنية.</p>
+                <span class="price">15 شيكل</span>
+            </div>
+        </div>
+
+        

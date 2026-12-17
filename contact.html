@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم زاد | حجز وتواصل</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">مطعم زاد</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="menu.html">قائمة الطعام</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html" class="active">حجز وتواصل</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <!-- نموذج الحجز والتواصل -->
+    <section class="contact-section container">
+        <h2 class="section-title">احجز طاولتك أو تواصل معنا</h2>
+
+        <div class="contact-grid">
+            <!-- فورم الحجز -->
+            <div class="form-container">
+                <h3>طلب حجز طاولة</h3>
+                <form id="booking-form">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل:</label>
+                        <input type="text" id="name" required placeholder="أدخل اسمك الكامل">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف:</label>
+                        <input type="tel" id="phone" required placeholder="059xxxxxxx">
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">عدد الأفراد:</label>
+                        <input type="number" id="guests" min="1" max="20" required placeholder="مثال: 4">
+                    </div>
+                    <div class="form-group">
+                        <label for="date">التاريخ والوقت:</label>
+                        <input type="datetime-local" id="date" required>
+                    </div>
+                    <button type="submit" class="btn btn-block">تأكيد الحجز</button>
+                </form>
+                <div id="form-message" class="form-success" style="display: none;">تم إرسال طلب الحجز بنجاح! سنتواصل معك قريباً.</div>
+            </div>
+
+            <!-- معلومات التواصل -->
+            <div class="contact-info">
+                <h3>معلومات الاتصال</h3>
+                <p>📍 <strong>العنوان:</strong> غزة - الرمال - شارع الشهداء</p>
+                <p>📞 <strong>الهاتف:</strong> 059-1234567</p>
+                <p>✉ <strong>البريد الإلكتروني:</strong> info@zad-restaurant.com</p>
+                <p>🕒 <strong>ساعات العمل:</strong> يومياً من الساعة 11:00 صباحاً حتى 11:00 مساءً</p>
+
+                <!-- خريطة توضيحية بسيطة -->
+                <div class="map-placeholder">
+                    🗺️ موقع المطعم على الخريطة (شارع الشهداء، غزة)
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - مطعم زاد</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
